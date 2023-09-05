@@ -12,9 +12,9 @@ Post Collection
 * Finished samples were taken to the Everglades Research and Education Center (EREC) for analysis.
 * "explanation of analyses"
 
-**Details**
+**Details** 
 
-'Carbek_Soil_Analysis_2022.csv': Combined analyses from preplant and postharvest soil samples at site FG-3 in 2022.
+`Carbek_Soil_Analysis_2022.csv`: Combined analyses from preplant and postharvest soil samples at site FG-3 in 2022.
 - 'Section': Number that corresponds to a specific section of the field, labeled 1-12.
 - 'Variety': Name of each crop variety that was tested. 10 varieties total. 
 	- 1: Sunn Hemp ('SH')
