@@ -10,6 +10,6 @@ Post Collection
 * Samples were dried for three or more days at 60 degrees C at the Range Cattle Research and Education Center (RCREC).
 * They were then ground down to 2mm size using a mortar and pestle or soil grinder.
 * Finished samples were taken to the Everglades Research and Education Center (EREC) for analysis.
-"explanation of analyses"
+* "explanation of analyses"
 
 'Carbek_Soil_Analysis_2022'
