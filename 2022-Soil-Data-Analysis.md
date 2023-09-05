@@ -12,4 +12,24 @@ Post Collection
 * Finished samples were taken to the Everglades Research and Education Center (EREC) for analysis.
 * "explanation of analyses"
 
-'Carbek_Soil_Analysis_2022'
+**Details**
+
+'Carbek_Soil_Analysis_2022.csv': Combined analyses from preplant and postharvest soil samples at site FG-3.
+- 'Section': Number that corresponds to a specific section of the field, labeled 1-12.
+- 'Variety': Name of each crop variety that was tested. 10 varieties total. 
+	- 1: Sunn Hemp ('SH')
+	- 2: Sorghum-Sudangrass ('SS')
+	- 3: 'Yuma'
+	- 4: 'Puma'
+	- 5: 'Yuma-S'
+	- 6: 'Dongma'
+	- 7: 'Zhongma'
+	- 8: 'Han-FNQ'
+	- 9: 'Han-NE'
+	- 10: 'Han-NW'
+- 'Treatment': Fertilizer treatment applied to rep. 
+	- 'No fert' = no fertilizer.
+	- 'Min fert' = 50 lbs N per acre + 50 lbs K2O per acre.
+	- 'High fert' = 150 lbs N per acre + 50 lbs K2O per acre.
+- 'Subsection': 1m^2 section of the treatment that was sampled from.
+	- 'NA': No distinction in harvest zones before emergence.
