@@ -1,8 +1,6 @@
-Welcome to the AgroEco-Problems wiki!
-
 Contained in this Wiki are the methods and information pertaining to the data file 'Carbek_Soil_Analysis_2022'
 
-Methods of Collection
+**Methods of Collection**
 
 Soil samples were collected at GPS-marked locations throughout the field, each corresponding to a specific 1m^2 sampling plot.
 * Samples were collected to a depth of 30cm using a post-hole digging shovel.
