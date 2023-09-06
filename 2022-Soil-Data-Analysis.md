@@ -14,7 +14,7 @@ Post Collection
 Analysis
 - pH: Calculated using a standard pH meter and electrode.
 - Active Carbon (`ActiveC`): Calculated using the permanganate oxidizable carbon method with a spectrophotometer. 
-        * Permanganate oxidizable carbon (`POXC`)(mg/kg) =  [0.02 mol/ L – (a + b × Abs)] × (9000 mg C/mol) × (0.02 L solution/Wt). Where,  
+* * Permanganate oxidizable carbon (`POXC`)(mg/kg) =  [0.02 mol/ L – (a + b × Abs)] × (9000 mg C/mol) × (0.02 L solution/Wt). Where,  
                 * 0.02 mol/L = initial solution concentration  
                 * a = intercept of the standard curve  
                 * b = slope of the standard curve  
