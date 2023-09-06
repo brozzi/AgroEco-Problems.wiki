@@ -14,7 +14,6 @@ Post Collection
 Analysis
 - pH: Calculated using a standard pH meter and electrode.
 - Active Carbon (`ActiveC`): Calculated using the permanganate oxidizable carbon method with a spectrophotometer. 
-
     * Permanganate oxidizable carbon (`POXC`)(mg/kg) =  [0.02 mol/ L – (a + b × Abs)] × (9000 mg C/mol) × (0.02 L solution/Wt). Where,  
         * 0.02 mol/L = initial solution concentration  
         * a = intercept of the standard curve  
@@ -27,7 +26,7 @@ Analysis
 * Total Phosphorus (`TP`): Calculated through a digestion procedure, using a muffle furnace and Inductively Coupled Plasma Spectroscopy (`ICP`) techniques.
 * Organic Matter (`OM`): The soil organic matter (`SOM`) was calculated by loss of ignition (`LOI`) using a muffle furnace. 
 * Water Holding Capacity (`WHC`): Calculated by the difference between the volume of water added and the volume of water drained, minus the water held in the filter paper (1.98 ± 0.18 Sd ml), plus the water previously in the soil.
-        * WHC = ((50ml — water drained — I .98 + water in soil previously)/50g) x 100         
+    * WHC = ((50ml — water drained — I .98 + water in soil previously)/50g) x 100         
 
 **Details** 
 
