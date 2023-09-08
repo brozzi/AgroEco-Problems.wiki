@@ -43,15 +43,15 @@ Analysis
 	- 7: `Zhongma`
 	- 8: `Han-FNQ`
 	- 9: `Han-NE`
-       - 10: `Han-NW`
+        * 10: `Han-NW`
 - `Fertilizer_treatment`: Fertilizer treatment applied to variety. 
 	- `None` = no fertilizer.
 	- `Minimum` = 50 lbs N per acre + 50 lbs K2O per acre.
 	- `High` = 150 lbs N per acre + 50 lbs K2O per acre.
 - `Rep`: 1m^2 section of the treatment that was sampled from.
-	- `NA`: No distinction in harvest zones before emergence.
-        - `1`: Rep one. The below average performing rep.
-        - `2`: Rep two. The above average performing rep. 
+    * `NA`: No distinction in harvest zones before emergence.
+    * `1`: Rep one. The below average performing rep.
+    * `2`: Rep two. The above average performing rep. 
 - `Sample_type`: The type of sample collected
         - `Preplant`: Soil sample taken before planting.
         - `Postharvest`: Soil sample taken after harvesting.
