@@ -21,9 +21,10 @@ Analysis
         * Abs = absorbance of unknown  
         * 9000 = milligrams of C oxidized by 1 mole of MnO4 changing from Mn7+ to Mn2+  
         * 0.02 L = volume of stock solution reacted  Wt = weight of air-dried soil sample in kg 
-* Total Carbon (`TC`): Calculated by the dry combustion method using an Elantech FlashSmart NC soil analyzer.
-* Mehlich-3-Phosphorus (`M3P`): "waiting for info from Jango, was not sent the first time."
-* Total Phosphorus (`TP`): Calculated through a digestion procedure, using a muffle furnace and Inductively Coupled Plasma Spectroscopy (`ICP`) techniques.
+* Total Carbon (`TC`): Calculated by method of dry combustion using an Elantech FlashSmart NC soil analyzer.
+* Mehlich-3-Phosphorus (`M3P`): Calculated using 20ml of Mehlich-3 extractant, then analyzed though Inductively Coupled Plasma Spectroscopy (`ICP`) using EPA method 200.7.
+    * Calculation: Initial P conc mg/L x ((Extract Vol 20ml)/1000)/soil sample wt g)) x 1000 = mg/kg P dry soil
+* Total Phosphorus (`TP`): Calculated through an extraction with 6 M HCL and analyzed through (`ICP`).
 * Organic Matter (`OM`): The soil organic matter (`SOM`) was calculated by loss of ignition (`LOI`) using a muffle furnace. 
 * Water Holding Capacity (`WHC`): Calculated by the difference between the volume of water added and the volume of water drained, minus the water held in the filter paper (1.98 ± 0.18 Sd ml), plus the water previously in the soil.
     * WHC = ((50ml — water drained — I .98 + water in soil previously)/50g) x 100         
