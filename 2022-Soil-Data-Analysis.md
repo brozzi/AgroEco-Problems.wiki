@@ -43,7 +43,7 @@ Analysis
 	- 7: `Zhongma`
 	- 8: `Han-FNQ`
 	- 9: `Han-NE`
-        - 10: `Han-NW`
+       - 10: `Han-NW`
 - `Fertilizer_treatment`: Fertilizer treatment applied to variety. 
 	- `None` = no fertilizer.
 	- `Minimum` = 50 lbs N per acre + 50 lbs K2O per acre.
